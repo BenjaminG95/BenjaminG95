@@ -22,18 +22,6 @@
 
 ----
 
-## 🚀 Side projects
-
-| Project | What it is | Stack |
-| --- | --- | --- |
-| [cotlpocketlab](https://cotlpocketlab.dev) | Wiki & tools for *Sky: Children of the Light* (EN/FR) | Laravel · Livewire |
-| MuffinCompass | Guides & builds for *Go Go Muffin* (EN/FR) | Laravel · Livewire |
-| Heartopia wiki | Bilingual wiki & guides for *Heartopia* | Laravel · Livewire · Tailwind |
-| MoonStrike | Mobile lane-war strategy game | Godot |
-| Idle Healer | Mobile idle game where you keep the raid alive | Godot · Laravel API |
-
-----
-
 ## 🧠 Skills
 
 ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)
